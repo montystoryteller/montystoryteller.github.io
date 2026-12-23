@@ -12,8 +12,8 @@ keywords:
 #image: "/images/giaf-logo.png"
 features:
 
-  - title: "The Winter Cherries & Other Seasonal Tales — Crown & Sceptre, Ross-on-Wye"
-    image: "/images/flyers_gallery/2026_12_08_crown_sceptre_winter_cherries.png"
+  - title: "Traditional Scottish Tales — Crown & Sceptre, Ross-on-Wye"
+    image: "/images/flyers_gallery/2027_01_26_scottish_crown_sceptre.png"
     content: ""
     bulletpoints:
       - "Tuesday, December 8th, 2026"
@@ -23,22 +23,21 @@ features:
       - "There may be merch..."
     button:
       enable: true
-      label: "Buy Tickets for 'Winter Cherries' — Crown & Sceptre — Ross-on-Wye"
-      link: "https://www.tickettailor.com/events/montystoryteller/2504311"
+      label: "Buy Tickets for 'Traditional Scottish Tales' — Crown & Sceptre — Ross-on-Wye"
+      link: "https://www.tickettailor.com/events/montystoryteller/2584912"
 
-  - title: "Tales for Winter Nights — Carvel Lane Coffee House, Cowes"
-    image: "/images/flyers_gallery/2026_12_17_carvel_winter.png"
+  - title: "Traditional Irish Tales — Crown & Sceptre, Ross-on-Wye"
+    image: "/images/flyers_gallery/2027_03_16_irish_crown_sceptre.png"
     content: ""
     bulletpoints:
-      - "Thursday, December 17th, 2026"
+      - "Tuesday, March 16th, 2026"
       - "Doors at 7, first story 7.30pm"
-      - "Tickets: £7 on the door (but reservations required in advance)"
-      - "Reservations: at the Coffee House, or carvellanecoffee on Instagram"
+      - "Tickets: £5 on the door"
       - "There will be merch..."
     button:
-      enable: false
-      label: "Buy Tickets for GIAF 2026 (Sold out, BUT official resales)"
-      link: "https://www.wrootrocks.com/festivals"
+      enable: true
+      label: "Buy Tickets for 'Traditional Irish Tales' — Crown & Sceptre — Ross-on-Wye"
+      link: "https://www.tickettailor.com/events/montystoryteller/2584913"
 
 
 # save as draft
